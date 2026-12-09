@@ -19,7 +19,7 @@ importers:
         version: 3.9.0
       date-and-time:
         specifier: ^4.1.1
-        version: 4.1.1
+        version: 4.9.0
       discord.js:
         specifier: ^14.25.1
         version: 14.25.1
@@ -180,8 +180,8 @@ packages:
     resolution: {integrity: sha512-T3S35zmD0Ai2B4ko6+mEM+k9C6tipe2nB9RLiGT6QL2Wn0Vsn2cCZAC8Oeuf4CaE00GZWVdpYitbpWCNlIWqdA==}
     hasBin: true
 
-  date-and-time@4.1.1:
-    resolution: {integrity: sha512-IqEzQvjaRO6KL6wxHaBsVZhzym+Kuk3VWmgydIjzbJD0Zwwa1YpvSZ/2rYR5qmAx1aDM8dMAxpQ9Wm4xQoUv3g==}
+  date-and-time@4.9.0:
+    resolution: {integrity: sha512-KrMhwRSX0eXu0kvqo7IOXm80df7ZCL+mu1s6gnc+dJP/VDdOAxZPNEsfJJdtlbU59wWEwTyABlMRBns0zZ37zw==}
     engines: {node: '>=18'}
 
   deepmerge-ts@7.1.5:
@@ -237,6 +237,7 @@ packages:
   glob@13.0.0:
     resolution: {integrity: sha512-tvZgpqk6fz4BaNZ66ZsRaZnbHvP/jG3uKJvAZOwEVUL4RTA5nJeeLYfyN9/VA8NX/V3IBG+hkeuGpKjvELkVhA==}
     engines: {node: 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
@@ -521,7 +522,7 @@ snapshots:
 
   cronstrue@3.9.0: {}
 
-  date-and-time@4.1.1: {}
+  date-and-time@4.9.0: {}
 
   deepmerge-ts@7.1.5: {}
 
